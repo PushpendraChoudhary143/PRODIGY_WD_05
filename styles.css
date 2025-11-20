@@ -1,0 +1,45 @@
+body {
+  background: linear-gradient(135deg, #57c1eb 0%, #246fa8 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+.weather-app {
+  background: #fff;
+  padding: 2.2em 2.2em 2.6em 2.2em;
+  border-radius: 16px;
+  box-shadow: 0 6px 28px #1a2c4750;
+  text-align: center;
+  min-width: 310px;
+}
+.weather-app input, .weather-app button {
+  padding: 0.7em;
+  font-size: 1em;
+  margin: 0.3em 0.2em;
+  border-radius: 7px;
+  border: 1px solid #b0e1fc;
+  outline: none;
+}
+.weather-app button {
+  background: #2590d1;
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: background 0.18s;
+}
+.weather-app button:hover {
+  background: #133c55;
+}
+#weather-output {
+  margin-top: 1.5em;
+  font-size: 1.1em;
+}
+.weather-icon {
+  width: 60px;
+  vertical-align: middle;
+}
